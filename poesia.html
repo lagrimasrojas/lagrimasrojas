@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nav Melech — Poesía. Donde la sintaxis se rompe.">
+  <title>Poesía — Nav Melech · Lágrimas Rojas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/archivo.css">
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav id="nav">
+    <a href="index.html" class="nav-brand"><span class="brand-lr">LR</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#textos" class="nav-link">textos</a></li>
+      <li><a href="index.html#sobre" class="nav-link">el autor</a></li>
+      <li><a href="index.html#publicaciones" class="nav-link">publicaciones</a></li>
+      <li><a href="index.html#contacto" class="nav-link">contacto</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" class="mobile-link">inicio</a></li>
+      <li><a href="cuento.html" class="mobile-link">cuento</a></li>
+      <li><a href="poesia.html" class="mobile-link">poesía</a></li>
+      <li><a href="tienda.html" class="mobile-link">tienda</a></li>
+    </ul>
+  </div>
+
+  <header class="archivo-hero archivo-hero-poesia">
+    <div class="archivo-hero-inner">
+      <a href="index.html" class="back-link">← volver</a>
+      <div class="archivo-num">02</div>
+      <h1 class="archivo-titulo">Poesía</h1>
+      <p class="archivo-desc">Donde la sintaxis se rompe para decir lo que la prosa no puede sostener.</p>
+    </div>
+    <div class="archivo-bg-num" aria-hidden="true">02</div>
+  </header>
+
+  <main class="archivo-main archivo-poesia-layout">
+
+    <div class="poemas-lista" id="poemasLista">
+
+      <!-- POEMA EJEMPLO — reemplazar con poemas reales -->
+      <article class="poema-item">
+        <div class="poema-meta">
+          <span class="tc-tag tc-tag-pub">publicado</span>
+          <span class="tc-medio">2023</span>
+        </div>
+        <h2 class="poema-titulo">Título del poema</h2>
+        <div class="poema-texto">
+          <p>Aquí van los primeros versos del poema.<br>
+          La ruptura de la línea<br>
+          como respiración.<br>
+          <span class="poema-resto">El resto del poema continúa aquí,<br>
+          expandiéndose hacia lo que no tiene nombre.</span></p>
+        </div>
+        <button class="poema-expandir">leer completo ↓</button>
+      </article>
+
+      <article class="poema-item">
+        <div class="poema-meta">
+          <span class="tc-tag tc-tag-ined">inédito</span>
+          <span class="tc-medio">2024</span>
+        </div>
+        <h2 class="poema-titulo">Otro poema</h2>
+        <div class="poema-texto">
+          <p>Las palabras de este poema aún inédito.<br>
+          Esperando su momento.<br>
+          <span class="poema-resto">El cuerpo completo del poema<br>
+          aguarda al lector que llegue.</span></p>
+        </div>
+        <button class="poema-expandir">leer completo ↓</button>
+      </article>
+
+      <article class="poema-item poema-pronto">
+        <p class="tc-pronto">Más poemas próximamente.<br>El archivo está en construcción.</p>
+      </article>
+
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="footer-brand">lágrimas<em>rojas</em>.com</span>
+      <span class="footer-copy">© 2024 Nav Melech — todos los textos reservados</span>
+    </div>
+    <div class="footer-right">
+      <a href="https://twitter.com/LgrimasRojas2" class="footer-social" target="_blank" rel="noopener">Twitter</a>
+      <a href="https://linktr.ee/navmelech" class="footer-social" target="_blank" rel="noopener">Linktree</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/archivo.js"></script>
+</body>
+</html>

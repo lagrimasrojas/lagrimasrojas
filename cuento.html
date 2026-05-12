@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nav Melech — Cuentos. Narrativa breve desde México.">
+  <title>Cuento — Nav Melech · Lágrimas Rojas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/archivo.css">
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav id="nav">
+    <a href="index.html" class="nav-brand"><span class="brand-lr">LR</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#textos" class="nav-link">textos</a></li>
+      <li><a href="index.html#sobre" class="nav-link">el autor</a></li>
+      <li><a href="index.html#publicaciones" class="nav-link">publicaciones</a></li>
+      <li><a href="index.html#contacto" class="nav-link">contacto</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" class="mobile-link">inicio</a></li>
+      <li><a href="cuento.html" class="mobile-link">cuento</a></li>
+      <li><a href="poesia.html" class="mobile-link">poesía</a></li>
+      <li><a href="tienda.html" class="mobile-link">tienda</a></li>
+    </ul>
+  </div>
+
+  <header class="archivo-hero">
+    <div class="archivo-hero-inner">
+      <a href="index.html" class="back-link">← volver</a>
+      <div class="archivo-num">01</div>
+      <h1 class="archivo-titulo">Cuento</h1>
+      <p class="archivo-desc">Historias en el umbral entre lo ordinario y lo que no tiene nombre. Narrativa breve desde México.</p>
+    </div>
+    <div class="archivo-bg-num" aria-hidden="true">01</div>
+  </header>
+
+  <main class="archivo-main">
+    <div class="archivo-filtros">
+      <button class="filtro-btn active" data-filtro="todo">Todo</button>
+      <button class="filtro-btn" data-filtro="publicado">Publicado</button>
+      <button class="filtro-btn" data-filtro="inedito">Inédito</button>
+    </div>
+
+    <div class="textos-grid" id="textosGrid">
+
+      <!-- TEXTO EJEMPLO — reemplazar con textos reales -->
+      <article class="texto-card" data-tipo="publicado">
+        <div class="tc-meta">
+          <span class="tc-tag tc-tag-pub">publicado</span>
+          <span class="tc-medio">La Nota Latina · 2023</span>
+        </div>
+        <h2 class="tc-titulo">Título del cuento</h2>
+        <p class="tc-fragmento">Incipit del cuento. Las primeras líneas que abren el mundo de la historia. Aquí va el arranque que atrapa al lector…</p>
+        <div class="tc-footer">
+          <span class="tc-palabras">~800 palabras</span>
+          <a href="#" class="tc-leer">leer →</a>
+        </div>
+      </article>
+
+      <article class="texto-card" data-tipo="inedito">
+        <div class="tc-meta">
+          <span class="tc-tag tc-tag-ined">inédito</span>
+          <span class="tc-medio">2024</span>
+        </div>
+        <h2 class="tc-titulo">Otro cuento</h2>
+        <p class="tc-fragmento">Las primeras líneas de este cuento aún sin publicar. Una historia que está esperando su momento para salir al mundo…</p>
+        <div class="tc-footer">
+          <span class="tc-palabras">~1200 palabras</span>
+          <a href="#" class="tc-leer">leer →</a>
+        </div>
+      </article>
+
+      <article class="texto-card tc-vacio">
+        <p class="tc-pronto">Más textos próximamente.<br>El archivo está en construcción.</p>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="footer-brand">lágrimas<em>rojas</em>.com</span>
+      <span class="footer-copy">© 2024 Nav Melech — todos los textos reservados</span>
+    </div>
+    <div class="footer-right">
+      <a href="https://twitter.com/LgrimasRojas2" class="footer-social" target="_blank" rel="noopener">Twitter</a>
+      <a href="https://linktr.ee/navmelech" class="footer-social" target="_blank" rel="noopener">Linktree</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/archivo.js"></script>
+</body>
+</html>

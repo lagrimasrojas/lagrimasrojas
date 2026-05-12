@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nav Melech — escritor. Cuento, poesía y microficción desde México.">
+  <meta name="author" content="Nav Melech">
+  <meta property="og:title" content="Lágrimas Rojas — Nav Melech">
+  <meta property="og:description" content="Cuento, poesía y microficción. Escritura desde el filo.">
+  <meta property="og:url" content="https://lagrimasrojas.com">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@LgrimasRojas2">
+  <title>Lágrimas Rojas — Nav Melech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-lr">LR</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#textos" class="nav-link">textos</a></li>
+      <li><a href="#sobre" class="nav-link">el autor</a></li>
+      <li><a href="#publicaciones" class="nav-link">publicaciones</a></li>
+      <li><a href="#contacto" class="nav-link">contacto</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#textos" class="mobile-link">textos</a></li>
+      <li><a href="#sobre" class="mobile-link">el autor</a></li>
+      <li><a href="#publicaciones" class="mobile-link">publicaciones</a></li>
+      <li><a href="#contacto" class="mobile-link">contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-text" aria-hidden="true">lágrimas</div>
+    <div class="hero-content">
+      <div class="hero-top">
+        <p class="hero-label">escritura · méxico</p>
+        <div class="hero-title-wrap">
+          <h1 class="hero-title">
+            <span class="ht-line ht-1">lágrimas</span>
+            <span class="ht-line ht-2"><em>rojas</em></span>
+          </h1>
+        </div>
+        <p class="hero-sub">Cuento · Poesía · Microficción</p>
+        <p class="hero-author">Nav Melech</p>
+      </div>
+      <div class="hero-bottom">
+        <a href="#textos" class="hero-cta">
+          <span>leer los textos</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="hero-divider"></div>
+        <p class="hero-quote">"Palabras que no piden permiso para sangrar."</p>
+      </div>
+    </div>
+    <div class="hero-side" aria-hidden="true">
+      <div class="side-line"></div>
+      <p class="side-text">lagrimasrojas.com</p>
+    </div>
+  </section>
+
+  <!-- GÉNEROS -->
+  <section class="generos" id="textos">
+    <div class="section-label">archivo</div>
+    <div class="generos-grid">
+
+      <a href="cuento.html" class="genero-card gc-cuento">
+        <div class="gc-num">01</div>
+        <div class="gc-body">
+          <h2 class="gc-title">Cuento</h2>
+          <p class="gc-desc">Historias en el umbral entre lo ordinario y lo que no tiene nombre.</p>
+        </div>
+        <div class="gc-arrow">→</div>
+      </a>
+
+      <a href="poesia.html" class="genero-card gc-poesia">
+        <div class="gc-num">02</div>
+        <div class="gc-body">
+          <h2 class="gc-title">Poesía</h2>
+          <p class="gc-desc">Donde la sintaxis se rompe para decir lo que la prosa no puede sostener.</p>
+        </div>
+        <div class="gc-arrow">→</div>
+      </a>
+
+      <a href="microficcion.html" class="genero-card gc-micro">
+        <div class="gc-num">03</div>
+        <div class="gc-body">
+          <h2 class="gc-title">Microficción</h2>
+          <p class="gc-desc">Mundos completos en el espacio de un parpadeo.</p>
+        </div>
+        <div class="gc-arrow">→</div>
+      </a>
+
+      <a href="tienda.html" class="genero-card gc-tienda">
+        <div class="gc-num">04</div>
+        <div class="gc-body">
+          <h2 class="gc-title">Tienda</h2>
+          <p class="gc-desc">PDFs, poemarios y textos completos. Descarga directa o Amazon.</p>
+        </div>
+        <div class="gc-arrow">→</div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FRAGMENTO DESTACADO -->
+  <section class="fragmento">
+    <div class="frag-deco" aria-hidden="true">"</div>
+    <div class="frag-inner">
+      <div class="frag-meta">
+        <span class="frag-tag">fragmento</span>
+        <p class="frag-obra">— próximamente —</p>
+      </div>
+      <blockquote class="frag-texto">
+        Aquí aparecerá el primer fragmento que elijas mostrar.<br>
+        Un verso, el inicio de un cuento, una microficción completa.<br>
+        <span class="frag-rojo">El sitio está hecho para que las palabras sean el centro.</span>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- SOBRE EL AUTOR -->
+  <section class="sobre" id="sobre">
+    <div class="section-label">el autor</div>
+    <div class="sobre-grid">
+      <div class="sobre-inicial" aria-hidden="true">N</div>
+      <div class="sobre-content">
+        <h2 class="sobre-titulo">Nav Melech</h2>
+        <p class="sobre-bio">
+          Escritor mexicano. Sus textos han aparecido en publicaciones de la UNAM, 
+          El Bastión de Papel y La Nota Latina. Premio en el concurso 
+          "Cuéntale tu Cuento a La Nota Latina" 2023. Su escritura habita los géneros 
+          sin pedir permiso: cuento, poesía, microficción.
+        </p>
+        <div class="sobre-links">
+          <a href="https://linktr.ee/navmelech" class="sobre-link" target="_blank" rel="noopener">
+            Linktree ↗
+          </a>
+          <a href="https://navmelech.tumblr.com/" class="sobre-link" target="_blank" rel="noopener">
+            Tumblr ↗
+          </a>
+          <a href="https://twitter.com/LgrimasRojas2" class="sobre-link" target="_blank" rel="noopener">
+            Twitter ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICACIONES -->
+  <section class="publicaciones" id="publicaciones">
+    <div class="section-label">reconocimientos</div>
+    <div class="pub-lista">
+
+      <a href="https://universodeletras.unam.mx/author/benjaminplan72-com/" class="pub-item" target="_blank" rel="noopener">
+        <div class="pub-info">
+          <span class="pub-medio">UNAM · Universo de Letras</span>
+          <span class="pub-titulo">Textos publicados</span>
+        </div>
+        <span class="pub-arrow">↗</span>
+      </a>
+
+      <a href="https://www.lanota-latina.com/cuentale-tu-cuento-a-la-nota-latina-2023-ganadores/" class="pub-item" target="_blank" rel="noopener">
+        <div class="pub-info">
+          <span class="pub-medio">La Nota Latina · 2023</span>
+          <span class="pub-titulo">Premio "Cuéntale tu Cuento" — X edición</span>
+        </div>
+        <span class="pub-arrow">↗</span>
+      </a>
+
+      <a href="https://www.lanota-latina.com/benjamin-contreras-rodriguez-cuentale-tu-cuento-a-la-nota-latina-representa-la-pluralidad-de-las-voces-hispanas/" class="pub-item" target="_blank" rel="noopener">
+        <div class="pub-info">
+          <span class="pub-medio">La Nota Latina</span>
+          <span class="pub-titulo">Entrevista — "La pluralidad de las voces hispanas"</span>
+        </div>
+        <span class="pub-arrow">↗</span>
+      </a>
+
+      <a href="https://julianandradejardi.com.mx/?s=%22Nav+Melech%22" class="pub-item" target="_blank" rel="noopener">
+        <div class="pub-info">
+          <span class="pub-medio">El Bastión de Papel</span>
+          <span class="pub-titulo">Historias y periodismo</span>
+        </div>
+        <span class="pub-arrow">↗</span>
+      </a>
+
+      <a href="https://podcasts.apple.com/us/podcast/episodio-5-resistiendo/id1536082716?i=1000512865452&l=es-MX" class="pub-item" target="_blank" rel="noopener">
+        <div class="pub-info">
+          <span class="pub-medio">Últimas Letras · Podcast</span>
+          <span class="pub-titulo">Episodio 5: Resistiendo</span>
+        </div>
+        <span class="pub-arrow">↗</span>
+      </a>
+
+      <a href="https://heyzine.com/flip-book/1da3f7bcda.html#page/85" class="pub-item" target="_blank" rel="noopener">
+        <div class="pub-info">
+          <span class="pub-medio">Aplazo #1 · Pa'Delante</span>
+          <span class="pub-titulo">Publicación literaria — pág. 85</span>
+        </div>
+        <span class="pub-arrow">↗</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contacto" id="contacto">
+    <div class="contacto-inner">
+      <p class="contacto-label">contacto</p>
+      <h2 class="contacto-titulo">¿Colaboraciones,<br><em>derechos, prensa?</em></h2>
+      <p class="contacto-sub">Escribe directamente. Se responde a todo.</p>
+      <div class="contacto-links">
+        <a href="https://linktr.ee/navmelech" class="contacto-btn" target="_blank" rel="noopener">
+          Linktree
+        </a>
+        <a href="mailto:navmelech@lagrimasrojas.com" class="contacto-btn contacto-btn-outline">
+          Correo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="footer-brand">lágrimas<em>rojas</em>.com</span>
+      <span class="footer-copy">© 2024 Nav Melech — todos los textos reservados</span>
+    </div>
+    <div class="footer-right">
+      <a href="https://twitter.com/LgrimasRojas2" class="footer-social" target="_blank" rel="noopener">Twitter</a>
+      <a href="https://linktr.ee/navmelech" class="footer-social" target="_blank" rel="noopener">Linktree</a>
+      <a href="https://navmelech.tumblr.com/" class="footer-social" target="_blank" rel="noopener">Tumblr</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

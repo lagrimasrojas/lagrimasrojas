@@ -1,0 +1,219 @@
+/* ============================
+   ARCHIVO — cuento & poesía
+   ============================ */
+
+/* HERO ARCHIVO */
+.archivo-hero {
+  min-height: 55vh;
+  padding: 8rem 3rem 5rem;
+  border-bottom: 1px solid rgba(154, 148, 139, 0.12);
+  position: relative; overflow: hidden;
+  display: flex; align-items: flex-end;
+}
+.archivo-hero-inner {
+  position: relative; z-index: 2;
+  max-width: 720px;
+}
+.back-link {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rojo);
+  margin-bottom: 3rem;
+  transition: opacity 0.3s;
+}
+.back-link:hover { opacity: 0.7; }
+.archivo-num {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  color: var(--rojo);
+  margin-bottom: 1rem;
+}
+.archivo-titulo {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 700;
+  font-style: italic;
+  color: var(--crema);
+  line-height: 0.9;
+  margin-bottom: 1.5rem;
+}
+.archivo-desc {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--gris);
+  max-width: 480px;
+  line-height: 1.8;
+}
+.archivo-bg-num {
+  position: absolute;
+  bottom: -0.2em; right: -0.05em;
+  font-family: var(--font-display);
+  font-size: clamp(12rem, 28vw, 26rem);
+  font-style: italic; font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(184, 41, 47, 0.06);
+  user-select: none; pointer-events: none;
+  line-height: 1;
+}
+
+/* FILTROS */
+.archivo-main { padding: 4rem 3rem; max-width: 1100px; }
+.archivo-filtros {
+  display: flex; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap;
+}
+.filtro-btn {
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  padding: 0.5rem 1.2rem;
+  background: transparent;
+  border: 1px solid rgba(154, 148, 139, 0.2);
+  color: var(--gris);
+  cursor: none;
+  transition: all 0.3s;
+}
+.filtro-btn:hover, .filtro-btn.active {
+  background: var(--rojo);
+  border-color: var(--rojo);
+  color: var(--crema);
+}
+
+/* GRID CUENTOS */
+.textos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 0;
+  border: 1px solid rgba(154, 148, 139, 0.12);
+}
+.texto-card {
+  padding: 2.5rem;
+  border-right: 1px solid rgba(154, 148, 139, 0.12);
+  border-bottom: 1px solid rgba(154, 148, 139, 0.12);
+  display: flex; flex-direction: column;
+  gap: 1rem;
+  transition: background 0.3s;
+}
+.texto-card:hover { background: rgba(184, 41, 47, 0.03); }
+.tc-meta { display: flex; align-items: center; gap: 0.8rem; }
+.tc-tag {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+}
+.tc-tag-pub { background: var(--rojo); color: var(--crema); }
+.tc-tag-ined { border: 1px solid rgba(154,148,139,0.4); color: var(--gris); }
+.tc-medio {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  letter-spacing: 0.2em;
+  color: var(--gris);
+  text-transform: uppercase;
+}
+.tc-titulo {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.5vw, 1.9rem);
+  font-style: italic; font-weight: 400;
+  color: var(--crema);
+  line-height: 1.2;
+}
+.tc-fragmento {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--gris);
+  line-height: 1.8;
+  font-style: italic;
+  flex: 1;
+}
+.tc-footer {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-top: auto; padding-top: 1rem;
+  border-top: 1px solid rgba(154, 148, 139, 0.1);
+}
+.tc-palabras {
+  font-family: var(--font-mono);
+  font-size: 0.5rem;
+  letter-spacing: 0.2em;
+  color: rgba(154, 148, 139, 0.5);
+  text-transform: uppercase;
+}
+.tc-leer {
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rojo);
+  transition: opacity 0.3s;
+}
+.tc-leer:hover { opacity: 0.7; }
+.tc-vacio {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 200px;
+  background: rgba(154, 148, 139, 0.03);
+}
+.tc-pronto {
+  font-family: var(--font-body);
+  font-style: italic;
+  color: rgba(154, 148, 139, 0.4);
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* POESÍA */
+.archivo-hero-poesia .archivo-titulo { font-weight: 400; }
+
+.archivo-poesia-layout { max-width: 760px; }
+.poemas-lista { display: flex; flex-direction: column; gap: 0; }
+.poema-item {
+  padding: 3rem 0;
+  border-bottom: 1px solid rgba(154, 148, 139, 0.1);
+}
+.poema-item:first-child { border-top: 1px solid rgba(154, 148, 139, 0.1); }
+.poema-meta { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.5rem; }
+.poema-titulo {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-style: italic; font-weight: 400;
+  color: var(--crema);
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+}
+.poema-texto p {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  color: var(--gris-claro);
+  line-height: 2;
+  font-style: italic;
+}
+.poema-resto {
+  display: none;
+}
+.poema-item.expandido .poema-resto { display: inline; }
+.poema-expandir {
+  display: inline-block;
+  margin-top: 1.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rojo);
+  background: none; border: none;
+  cursor: none;
+  padding: 0;
+  transition: opacity 0.3s;
+}
+.poema-expandir:hover { opacity: 0.7; }
+.poema-pronto { display: flex; align-items: center; justify-content: center; min-height: 120px; }
+
+@media (max-width: 768px) {
+  .archivo-hero { padding: 6rem 1.5rem 3rem; }
+  .archivo-main { padding: 3rem 1.5rem; }
+  .textos-grid { grid-template-columns: 1fr; }
+}

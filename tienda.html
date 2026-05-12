@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nav Melech — Tienda. PDFs y libros disponibles.">
+  <title>Tienda — Nav Melech · Lágrimas Rojas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tienda.css">
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav id="nav">
+    <a href="index.html" class="nav-brand"><span class="brand-lr">LR</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html#textos" class="nav-link">textos</a></li>
+      <li><a href="index.html#sobre" class="nav-link">el autor</a></li>
+      <li><a href="index.html#publicaciones" class="nav-link">publicaciones</a></li>
+      <li><a href="index.html#contacto" class="nav-link">contacto</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html" class="mobile-link">inicio</a></li>
+      <li><a href="cuento.html" class="mobile-link">cuento</a></li>
+      <li><a href="poesia.html" class="mobile-link">poesía</a></li>
+      <li><a href="tienda.html" class="mobile-link">tienda</a></li>
+    </ul>
+  </div>
+
+  <header class="tienda-hero">
+    <div class="tienda-hero-inner">
+      <a href="index.html" class="back-link">← volver</a>
+      <div class="archivo-num">04</div>
+      <h1 class="archivo-titulo">Tienda</h1>
+      <p class="archivo-desc">PDFs de descarga directa y libros en Amazon. Apoya la escritura independiente.</p>
+    </div>
+    <div class="archivo-bg-num" aria-hidden="true">$</div>
+  </header>
+
+  <main class="tienda-main">
+
+    <!-- SECCIÓN: PDFs vía Gumroad -->
+    <section class="tienda-seccion">
+      <div class="tienda-sec-header">
+        <p class="tienda-sec-label">descarga directa</p>
+        <h2 class="tienda-sec-titulo">PDFs</h2>
+        <p class="tienda-sec-desc">Descarga inmediata. Pago con tarjeta o PayPal vía Gumroad.</p>
+      </div>
+      <div class="productos-grid">
+
+        <!-- PRODUCTO EJEMPLO — reemplazar con tus PDFs reales de Gumroad -->
+        <article class="producto-card">
+          <div class="prod-portada prod-portada-placeholder">
+            <span class="prod-portada-letra">LR</span>
+          </div>
+          <div class="prod-info">
+            <span class="prod-formato">PDF · Poemario</span>
+            <h3 class="prod-titulo">Título del poemario</h3>
+            <p class="prod-desc">Breve descripción del contenido. Qué lo hace único. Por qué vale leerlo.</p>
+            <div class="prod-footer">
+              <span class="prod-precio">$XX MXN</span>
+              <!-- Reemplaza el href con tu enlace de Gumroad cuando lo tengas -->
+              <a href="#" class="prod-btn" target="_blank" rel="noopener">comprar en Gumroad →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto-card">
+          <div class="prod-portada prod-portada-placeholder">
+            <span class="prod-portada-letra">LR</span>
+          </div>
+          <div class="prod-info">
+            <span class="prod-formato">PDF · Cuento</span>
+            <h3 class="prod-titulo">Título del cuento</h3>
+            <p class="prod-desc">Descripción breve del cuento. El gancho que hace que el lector quiera descargarlo.</p>
+            <div class="prod-footer">
+              <span class="prod-precio">$XX MXN</span>
+              <a href="#" class="prod-btn" target="_blank" rel="noopener">comprar en Gumroad →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="producto-card prod-pronto">
+          <div class="prod-info">
+            <span class="prod-formato">próximamente</span>
+            <h3 class="prod-titulo">Más textos en preparación</h3>
+            <p class="prod-desc">El archivo de descarga está creciendo. Suscríbete para saber cuándo salen nuevos textos.</p>
+            <div class="prod-footer">
+              <a href="https://linktr.ee/navmelech" class="prod-btn prod-btn-outline" target="_blank" rel="noopener">seguir en Linktree →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN: Amazon KDP -->
+    <section class="tienda-seccion tienda-amazon">
+      <div class="tienda-sec-header">
+        <p class="tienda-sec-label">distribución global</p>
+        <h2 class="tienda-sec-titulo">En Amazon</h2>
+        <p class="tienda-sec-desc">Ebook (Kindle) y edición física bajo demanda. Disponible en todo el mundo.</p>
+      </div>
+      <div class="amazon-grid">
+
+        <!-- PRODUCTO AMAZON EJEMPLO — reemplazar con ASIN real cuando publiques -->
+        <article class="amazon-card">
+          <div class="amazon-portada">
+            <span class="amazon-portada-letra">LR</span>
+          </div>
+          <div class="amazon-info">
+            <span class="prod-formato">Ebook · Kindle</span>
+            <h3 class="prod-titulo">Título del libro</h3>
+            <p class="prod-desc">Descripción del libro para Amazon. Aquí va el texto que convence al lector de comprarlo.</p>
+            <div class="prod-footer">
+              <span class="prod-precio">próximamente</span>
+              <!-- Reemplaza href con: https://amazon.com/dp/TU_ASIN -->
+              <a href="#" class="prod-btn prod-btn-amazon" target="_blank" rel="noopener">ver en Amazon →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- NOTA sobre plataformas -->
+    <section class="tienda-nota">
+      <p class="nota-texto">
+        <strong>Gumroad</strong> — descarga inmediata, precio justo, sin intermediarios.<br>
+        <strong>Amazon KDP</strong> — distribución global, ebook Kindle + impresión bajo demanda.
+      </p>
+      <p class="nota-sub">Cada compra apoya directamente la escritura independiente.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <span class="footer-brand">lágrimas<em>rojas</em>.com</span>
+      <span class="footer-copy">© 2024 Nav Melech — todos los textos reservados</span>
+    </div>
+    <div class="footer-right">
+      <a href="https://twitter.com/LgrimasRojas2" class="footer-social" target="_blank" rel="noopener">Twitter</a>
+      <a href="https://linktr.ee/navmelech" class="footer-social" target="_blank" rel="noopener">Linktree</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
